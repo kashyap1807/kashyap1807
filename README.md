@@ -7,7 +7,7 @@
 
 - 👨🏻‍💻 Results-driven Software Engineer with 2.8+ years of experience in enterprise insurance and consumer fintech. Building an employee-benefits administration platform for a Fortune 500 insurance broker operating in 40+ countries, shipped features for an investment platform serving 2M+ users. Skilled in .NET Core, Angular, Azure, and SQL Server, with a record of cutting query times 40% and debugging effort 50% through performance tuning and AI-assisted development.
 
-- 📃 More About me [Portfolio](https://kashyappportfolio.netlify.app/)
+- 📃 More About me [Portfolio](https://kashyapchudasama.com/)
 
 
 
