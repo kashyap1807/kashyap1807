@@ -5,7 +5,7 @@
 <img align="right" alt="Coding" width="300" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif">
 
 
-- 👨🏻‍💻 Results-driven Software Engineer with 2.8+ years of experience in enterprise insurance and consumer fintech. Building an employee-benefits administration platform for a Fortune 500 insurance broker operating in 40+ countries, shipped features for an investment platform serving 2M+ users. Skilled in .NET Core, Angular, Azure, and SQL Server, with a record of cutting query times 40% and debugging effort 50% through performance tuning and AI-assisted development.
+- 👨🏻‍💻 AI-native Full Stack Developer with nearly 3 years of experience building enterprise and consumer web applications with C#, ASP.NET Core Web API, Angular and SQL. Shipped features for a fintech investment platform serving 2M+ users, and now deliver on an employee-benefits platform for a Fortune 500 insurance broker operating in 40+ countries. Picks up unfamiliar codebases quickly, owns projects end to end and mentors new developers. Recognized as Employee of the Quarter (Top Performer).
 
 - 📃 More About me [Portfolio](https://kashyapchudasama.com/)
 
