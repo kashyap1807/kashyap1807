@@ -6,6 +6,8 @@
  
 Full Stack Developer with **nearly 3 years** of experience building enterprise and consumer web applications with **C#, ASP.NET Core Web API, Angular and SQL**. Shipped features for a fintech investment platform serving **2M+ users**, and now deliver on an employee-benefits platform for a **Fortune 500 insurance broker** operating in **40+ countries**. Picks up unfamiliar codebases quickly, works daily with **MCP-connected AI agents**, owns projects end to end and mentors new developers. Recognized as **Employee of the Quarter (Top Performer)**.
 
+### 📞 Contacts
+
 <p align="center">
   <a href="https://kashyapchudasama.com"><img src="assets/web.svg" height="44" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/kashyap1807/"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>&nbsp;
