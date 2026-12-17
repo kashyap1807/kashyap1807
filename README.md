@@ -7,10 +7,10 @@
 Full Stack Developer with **nearly 3 years** of experience building enterprise and consumer web applications with **C#, ASP.NET Core Web API, Angular and SQL**. Shipped features for a fintech investment platform serving **2M+ users**, and now deliver on an employee-benefits platform for a **Fortune 500 insurance broker** operating in **40+ countries**. Picks up unfamiliar codebases quickly, works daily with **MCP-connected AI agents**, owns projects end to end and **mentors new developers**. Recognized as **Employee of the Quarter (Top Performer)**.
 
 <p align="center">
-  <a href="https://kashyapchudasama.com"><img src="assets/web.svg" height="44" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/kashyap1807/"><img src="https://skillicons.dev/icons?i=linkedin" height="44" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:kashyapchudasama0@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="44" alt="Email" /></a>&nbsp;
-  <a href="https://x.com/kashyapp_01"><img src="https://skillicons.dev/icons?i=twitter" height="44" alt="X" /></a>
+  <a href="https://kashyapchudasama.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Website-8f6bff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=211b3d" /></a>
+  <a href="https://www.linkedin.com/in/kashyap1807/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=211b3d" /></a>
+  <a href="mailto:kashyapchudasama0@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=211b3d" /></a>
+  <a href="https://x.com/kashyapp_01"><img alt="X" src="https://img.shields.io/badge/X-Follow-3a3163?style=for-the-badge&logo=x&logoColor=white&labelColor=211b3d" /></a>
 </p>
 
 ### ⚡ Impact
